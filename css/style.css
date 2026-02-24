@@ -59,13 +59,15 @@ main {
 .valeron__item {
   background: #FFFFFF;
   border: 1px solid #E2E4E8;
-  width: 500px;
+  width: 100%;
+  max-width: 500px;
   border-radius: 28px;
   margin: 0 0 30px;
 }
 
 .valeron__div {
-  width: 500px; 
+  width: 100%; 
+  max-width: 500px;
   border-radius: 28px;
   border-width: 1px;
   background: #FFFFFF;
@@ -74,7 +76,7 @@ main {
 
 .valeron__img {
   max-height: 400px;
-  width: 500px;
+  width: 100%;
   display: block;
   object-fit: cover;
 }
@@ -103,4 +105,45 @@ main {
 .footer__contakt {
   display: block;
   margin: 0 auto;
+}
+
+
+
+
+
+
+
+
+/* Для планшетов (экраны меньше 768px) */
+@media (max-width: 768px) {
+    .valeron__item {
+        width: 90%;  /* Вместо фиксированных 500px - 90% от экрана */
+        margin: 0 auto 20px;
+    }
+    
+    .valeron__div {
+        width: 100%;  /* Растягиваем на всю ширину родителя */
+    }
+    
+    .valeron__img {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+}
+
+/* Для телефонов (экраны меньше 480px) */
+@media (max-width: 480px) {
+    .header_ooo {
+        font-size: 18px;  /* Уменьшаем текст шапки */
+    }
+    
+    .valeron__text {
+        font-size: 14px;
+        margin: 5px auto 20px;
+    }
+    
+    .valeron__list {
+        padding: 0 10px;  /* Добавляем отступы по бокам */
+    }
 }
